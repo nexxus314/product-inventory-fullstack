@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+:root {
+  /* Light mode colors */
+  --coffee-50: #FDF5E6;
+  --coffee-100: #FFF8DC;
+  --coffee-200: #F5E6D3;
+  --coffee-300: #E8D5C4;
+  --coffee-400: #D4A574;
+  --coffee-500: #A0522D;
+  --coffee-600: #8B4513;
+  --coffee-700: #6F4E37;
+  --coffee-800: #5D4037;
+  --coffee-900: #3E2723;
+
+  --latte-50: #FFFEF9;
+  --latte-100: #FFFBF0;
+  --latte-200: #FDF5E6;
+  --latte-300: #FAEBD7;
+  --latte-400: #F5DEB3;
+
+  --espresso-50: #6D4C41;
+  --espresso-100: #5D4037;
+  --espresso-200: #4E342E;
+  --espresso-300: #3E2723;
+}
+
+
+
+@theme {
+  --color-coffee-50: var(--coffee-50);
+  --color-coffee-100: var(--coffee-100);
+  --color-coffee-200: var(--coffee-200);
+  --color-coffee-300: var(--coffee-300);
+  --color-coffee-400: var(--coffee-400);
+  --color-coffee-500: var(--coffee-500);
+  --color-coffee-600: var(--coffee-600);
+  --color-coffee-700: var(--coffee-700);
+  --color-coffee-800: var(--coffee-800);
+  --color-coffee-900: var(--coffee-900);
+
+  --color-latte-50: var(--latte-50);
+  --color-latte-100: var(--latte-100);
+  --color-latte-200: var(--latte-200);
+  --color-latte-300: var(--latte-300);
+  --color-latte-400: var(--latte-400);
+
+  --color-espresso-50: var(--espresso-50);
+  --color-espresso-100: var(--espresso-100);
+  --color-espresso-200: var(--espresso-200);
+  --color-espresso-300: var(--espresso-300);
+}
+
+body {
+  background-color: var(--color-coffee-50);
+  color: var(--color-coffee-900);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
